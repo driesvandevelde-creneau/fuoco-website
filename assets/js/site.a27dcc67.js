@@ -1,10 +1,10 @@
 
 (function () {
   var names = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-  var shortOffers = ['Happy hours', 'Happy hours', 'Fiery ladies night · Happy hours', 'Steak. Wine. Fire. · Happy hours', 'Fuoco goes live · Happy hours', 'Happy hours', 'Fuoco brunch · Happy hours'];
-  var longOffers = ['Happy hours 17.00–20.00', 'Happy hours 17.00–20.00', 'Fiery ladies night from 17.00 · Happy hours 17.00–20.00', 'Steak. Wine. Fire. from 17.00 · Happy hours 17.00–20.00', 'Fuoco goes live 20.00–23.00 · Happy hours 17.00–20.00', 'Happy hours 17.00–20.00', 'Fuoco brunch 14.00–17.00 · Happy hours 17.00–20.00'];
-  var tonight = ['Happy hours 17.00–20.00', 'Happy hours 17.00–20.00', 'Fiery ladies night', 'Steak. Wine. Fire.', 'Fuoco goes live, 20.00', 'Happy hours 17.00–20.00', 'Fuoco brunch, 14.00'];
-  var hours = ['17.00–01.00', '17.00–01.00', '17.00–01.00', '17.00–01.00', '17.00–01.00', '17.00–02.00', '14.00–02.00'];
+  var shortOffers = ['Paella Sundays · Happy hours', 'Happy hours', 'Fiery ladies night · Happy hours', 'Steak. Wine. Fire. · Happy hours', 'Happy hours', 'Happy hours', 'Fuoco brunch · Happy hours'];
+  var longOffers = ['Paella Sundays from 12.00 · Happy hours 17.00–20.00', 'Happy hours 17.00–20.00', 'Fiery ladies night from 17.00 · Happy hours 17.00–20.00', 'Steak. Wine. Fire. from 17.00 · Happy hours 17.00–20.00', 'Happy hours 17.00–20.00', 'Happy hours 17.00–20.00', 'Fuoco brunch 14.00–17.00 · Happy hours 17.00–20.00'];
+  var tonight = ['Paella Sundays, 12.00', 'Happy hours 17.00–20.00', 'Fiery ladies night', 'Steak. Wine. Fire.', 'Happy hours 17.00–20.00', 'Happy hours 17.00–20.00', 'Fuoco brunch, 14.00'];
+  var hours = ['12.00–01.00', '17.00–01.00', '17.00–01.00', '17.00–01.00', '17.00–01.00', '17.00–02.00', '14.00–02.00'];
   var t = new Date().getDay();
 
   function el(tag, cls, text, style) {
